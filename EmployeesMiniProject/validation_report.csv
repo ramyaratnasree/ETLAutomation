@@ -1,0 +1,11 @@
+Rule Name,Status,Failed Count
+Employee ID is mandatory,Passed,0
+Employee ID is unique,Failed,2
+Employee Name is mandatory,Failed,1
+Email is mandatory,Failed,1
+Email is unique,Failed,2
+Age is within range,Failed,2
+Salary is positive,Failed,2
+Department is valid,Failed,1
+Employment status is valid,Failed,1
+Joining Date is valid,Failed,2
